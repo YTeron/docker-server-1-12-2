@@ -11,13 +11,9 @@ services:
       - TYPE=FORGE
       - VERSION=1.12.2
       - FORGE_VERSION=14.23.5.2859
+      - MEMORY=8G
     container_name: minecraft
     stdin_open: true
     tty: true
-    deploy:
-      resources:
-        limits:
-          cpus: '8.0'
-          memory: 8G
-        reservations:
-          memory: 7G
+    mem_limit: 8g
+    cpus: 8.0
